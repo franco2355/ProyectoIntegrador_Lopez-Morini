@@ -14,9 +14,3 @@ del lado del cliente, junto con mejoras en la navegación autónoma.
 
 ## Cronograma
 Gantt del proyecto en Jira: https://salus-anteproyecto.atlassian.net (proyecto SALUS, vista Cronograma).
-
-## Estructura del repositorio
-- `docs/` — anteproyecto, informes y documentación técnica.
-- `plataforma/` — servicio central (identidad, autorización, relé de video y señalización, facturación).
-- `cockpit/` — adaptaciones de Cockpit para múltiples robots.
-- `navegacion/` — mejoras de navegación autónoma sobre ROS 2.
